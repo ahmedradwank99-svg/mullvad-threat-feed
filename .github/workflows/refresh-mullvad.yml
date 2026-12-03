@@ -1,0 +1,36 @@
+name: Refresh Mullvad Sophos Feeds
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Refresh feeds
+        run: python update_mullvad_feeds.py
+
+      - name: Commit updated feeds
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Mullvad_2026.12_ThreatFeed_IPv4.txt Mullvad_2026.12_ThreatFeed_Domains.txt Mullvad_2026.12_active_IPv6.txt Mullvad_DNS_Optional_IPv4.txt Mullvad_ControlPlane_Optional_Domains.txt
+          if git diff --cached --quiet; then
+            echo "No feed changes."
+          else
+            git commit -m "Refresh Mullvad relay feeds"
+            git push
+          fi
