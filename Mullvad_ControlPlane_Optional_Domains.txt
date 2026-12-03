@@ -1,0 +1,9 @@
+adblock.dns.mullvad.net
+all.dns.mullvad.net
+api.mullvad.net
+base.dns.mullvad.net
+dns.mullvad.net
+extended.dns.mullvad.net
+family.dns.mullvad.net
+mullvad.net
+mullvadvpn.net
