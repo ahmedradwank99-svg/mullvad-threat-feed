@@ -411,6 +411,8 @@ fr-par-wg-socks5-102.relays.mullvad.net
 fr-par-wg-socks5-103.relays.mullvad.net
 fr-par-wg-socks5-301.relays.mullvad.net
 fr-par-wg-socks5-302.relays.mullvad.net
+gb-glw-wg-002.relays.mullvad.net
+gb-glw-wg-socks5-002.relays.mullvad.net
 gb-lon-br-001.relays.mullvad.net
 gb-lon-wg-001.blockerad.eu
 gb-lon-wg-001.relays.mullvad.net
@@ -766,6 +768,10 @@ sg-sin-wg-socks5-003.relays.mullvad.net
 sg-sin-wg-socks5-101.relays.mullvad.net
 sg-sin-wg-socks5-102.relays.mullvad.net
 sg-sin-wg-socks5-103.relays.mullvad.net
+si-lju-wg-001.relays.mullvad.net
+si-lju-wg-002.relays.mullvad.net
+si-lju-wg-socks5-001.relays.mullvad.net
+si-lju-wg-socks5-002.relays.mullvad.net
 sk-bts-wg-001.relays.mullvad.net
 sk-bts-wg-002.relays.mullvad.net
 sk-bts-wg-socks5-001.relays.mullvad.net
