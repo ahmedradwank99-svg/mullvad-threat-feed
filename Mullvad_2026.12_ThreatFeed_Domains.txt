@@ -326,11 +326,13 @@ ee-tll-wg-103.relays.mullvad.net
 ee-tll-wg-socks5-101.relays.mullvad.net
 ee-tll-wg-socks5-102.relays.mullvad.net
 ee-tll-wg-socks5-103.relays.mullvad.net
+es-bcn-wg-001.relays.mullvad.net
 es-bcn-wg-101.blockerad.eu
 es-bcn-wg-101.relays.mullvad.net
 es-bcn-wg-102.blockerad.eu
 es-bcn-wg-102.relays.mullvad.net
 es-bcn-wg-103.relays.mullvad.net
+es-bcn-wg-socks5-001.relays.mullvad.net
 es-bcn-wg-socks5-101.relays.mullvad.net
 es-bcn-wg-socks5-102.relays.mullvad.net
 es-bcn-wg-socks5-103.relays.mullvad.net
@@ -411,7 +413,9 @@ fr-par-wg-socks5-102.relays.mullvad.net
 fr-par-wg-socks5-103.relays.mullvad.net
 fr-par-wg-socks5-301.relays.mullvad.net
 fr-par-wg-socks5-302.relays.mullvad.net
+gb-glw-wg-001.relays.mullvad.net
 gb-glw-wg-002.relays.mullvad.net
+gb-glw-wg-socks5-001.relays.mullvad.net
 gb-glw-wg-socks5-002.relays.mullvad.net
 gb-lon-br-001.relays.mullvad.net
 gb-lon-wg-001.blockerad.eu
@@ -656,8 +660,12 @@ pl-waw-wg-socks5-201.relays.mullvad.net
 pl-waw-wg-socks5-202.relays.mullvad.net
 pt-lis-wg-201.relays.mullvad.net
 pt-lis-wg-202.relays.mullvad.net
+pt-lis-wg-301.relays.mullvad.net
+pt-lis-wg-302.relays.mullvad.net
 pt-lis-wg-socks5-201.relays.mullvad.net
 pt-lis-wg-socks5-202.relays.mullvad.net
+pt-lis-wg-socks5-301.relays.mullvad.net
+pt-lis-wg-socks5-302.relays.mullvad.net
 ro-buh-wg-011.blockerad.eu
 ro-buh-wg-011.relays.mullvad.net
 ro-buh-wg-012.blockerad.eu
