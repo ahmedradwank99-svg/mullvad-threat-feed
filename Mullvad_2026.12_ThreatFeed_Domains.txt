@@ -541,6 +541,7 @@ jp-osa-wg-socks5-102.relays.mullvad.net
 jp-osa-wg-socks5-103.relays.mullvad.net
 jp-tyo-br-201.relays.mullvad.net
 jp-tyo-wg-001.relays.mullvad.net
+jp-tyo-wg-002.relays.mullvad.net
 jp-tyo-wg-101.relays.mullvad.net
 jp-tyo-wg-102.relays.mullvad.net
 jp-tyo-wg-201.blockerad.eu
@@ -550,6 +551,7 @@ jp-tyo-wg-202.relays.mullvad.net
 jp-tyo-wg-203.blockerad.eu
 jp-tyo-wg-203.relays.mullvad.net
 jp-tyo-wg-socks5-001.relays.mullvad.net
+jp-tyo-wg-socks5-002.relays.mullvad.net
 jp-tyo-wg-socks5-101.relays.mullvad.net
 jp-tyo-wg-socks5-102.relays.mullvad.net
 jp-tyo-wg-socks5-201.relays.mullvad.net
